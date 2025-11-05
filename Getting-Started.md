@@ -1,11 +1,3 @@
----
-title: Getting Started
-description: Primeiros passos com o MVP Estetoscópio
-category: user
-tags: [inicio, tutorial, instalacao]
-lastUpdated: 2025-11-05
----
-
 # 🚀 Getting Started
 
 Bem-vindo ao MVP Estetoscópio! Este guia vai ajudá-lo a começar a usar o sistema de flashcards com repetição espaçada.
