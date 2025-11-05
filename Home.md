@@ -30,10 +30,10 @@ Para desenvolvedores que querem contribuir ou entender o código:
 
 Para mantenedores do projeto:
 
-- **[Agents](./maintainer/agents.md)** - Agentes de automação
-- **[Claude Context](./maintainer/claude-context.md)** - Contexto completo para IA
-- **[Release Guide](./maintainer/release-guide.md)** - Guia de releases
-- **[Release Manager Quickstart](./maintainer/release-manager-quickstart.md)** - Quick start do release manager
+- **[Agents](./agents)** - Agentes de automação
+- **[Claude Context](./claude-context)** - Contexto completo para IA
+- **[Release Guide](./release-guide)** - Guia de releases
+- **[Release Manager Quickstart](./release-manager-quickstart)** - Quick start do release manager
 
 ### 🚀 [Releases](./releases/) - Notas de Lançamento
 
