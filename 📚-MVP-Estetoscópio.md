@@ -1,4 +1,4 @@
-# 📚 Documentação - MVP Estetoscópio
+📚 Documentação - MVP Estetoscópio
 
 Bem-vindo à documentação completa do MVP Estetoscópio!
 
