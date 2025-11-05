@@ -2,10 +2,10 @@
 
 ### 👥 Usuário
 
-- [Getting Started](user/getting-started)
-- [User Guide](user/user-guide)
-- [Examples](user/examples)
-- [FAQ](user/faq)
+- [Getting Started](getting-started)
+- [User Guide](user-guide)
+- [Examples](examples)
+- [FAQ](faq)
 
 ### 💻 Desenvolvedor
 
