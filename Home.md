@@ -30,10 +30,10 @@ Para desenvolvedores que querem contribuir ou entender o código:
 
 Para mantenedores do projeto:
 
-- **[Agents](./agents)** - Agentes de automação
-- **[Claude Context](./claude-context)** - Contexto completo para IA
-- **[Release Guide](./release-guide)** - Guia de releases
-- **[Release Manager Quickstart](./release-manager-quickstart)** - Quick start do release manager
+- **[Agents](./maintainer/agents.md)** - Agentes de automação
+- **[Claude Context](./maintainer/claude-context.md)** - Contexto completo para IA
+- **[Release Guide](./maintainer/release-guide.md)** - Guia de releases
+- **[Release Manager Quickstart](./maintainer/release-manager-quickstart.md)** - Quick start do release manager
 
 ### 🚀 [Releases](./releases/) - Notas de Lançamento
 
@@ -59,7 +59,7 @@ Veja [IMPLEMENTACAO_MDX.md](./IMPLEMENTACAO_MDX.md) para detalhes técnicos.
 
 ## 🔍 Navegação Rápida
 
-### Quero...
+### Quero
 
 - **Começar a usar** → [Getting Started](./user/getting-started.md)
 - **Aprender a usar** → [User Guide](./user/user-guide.md)
@@ -153,7 +153,7 @@ Precisa de ajuda?
 
 - **Issues**: [GitHub Issues](https://github.com/bernardopg/mvp-estetoscopio/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/bernardopg/mvp-estetoscopio/discussions)
-- **Email**: bernardo.gomes@bebitterbebetter.com.br
+- **Email**: <bernardo.gomes@bebitterbebetter.com.br>
 - **Instagram**: [@be.pgomes](https://instagram.com/be.pgomes)
 
 ---
